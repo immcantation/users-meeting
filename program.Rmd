@@ -109,3 +109,376 @@ Agence Nationale de la Recherche (grant number ANR-22-CE15-0043) and by the Rég
 <div class="back-to-program">
 [↑ Back to Program](#header)
 </div>
+
+### A Clonal View of Human B Cell Organization Across Tonsil and Blood {#session3}
+
+<strong>Arjun Nair</strong>, Suhas Sureshchandra, Jenna M. Kastenschmidt, Andrew M. Sorn, Mahina Tabassum Mitul,
+Timothy B. Yates, Evien Cheng, Aviv Benchorin, Kyle Batucal, Allyssa Daugherty, Samuel J.H. Murphy, Chandrani
+Thakur, Douglas Trask, Gurpreet Ahuja, Qiu Zhong, Annie Moisan, Andreas Tiffeau-Mayer, Naresha Saligrama, Lisa
+E. Wagar<sup>\*</sup>
+
+<!-- TODO: affiliations pending from author -->
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+Blood is often used to study human B cells, although germinal center (GC) reactions and much of B cell
+differentiation occur in lymphoid tissues. The relationship between circulating and tissue B cell lineages, and
+whether clonal relatives share phenotypes across sites, remains unclear. We profiled 2.25 million B cell
+transcriptomes from matched tonsils and blood of 10 pediatric and adult donors, including 1.45 million with
+heavy-chain BCR sequences. Using Immcantation (Change-O, SCOPer, SHazaM, Alakazam, Dowser/IgPhyML), we defined
+clones, quantified somatic hypermutation (SHM), and reconstructed lineage trees linking ancestry, tissue, and
+cell state.
+
+Paired lineage analyses across compartments revealed that blood captured a minor selected fraction of tonsillar
+lineages, and that B cell phenotype was an unreliable proxy for ancestry. Most expanded clones were
+tonsil-restricted, and circulating IgA antibody-secreting cells (ASCs) belonged to different families than
+tonsillar IgG ASCs. Memory B cells frequently contained lineages that blurred the “conventional/atypical”
+boundary. Within shared GC lineages, five light-zone states differed in somatic hypermutation (SHM) and class
+switching; this association between state and isotype persisted after accounting for SHM, indicating that
+antibody class may not simply be a readout of accumulated GC activity. We also identified three pre-GC states
+that showed naive-adjacent or memory-associated features, suggesting distinct histories among B cells poised for
+GC participation.
+
+Together, this paired-tissue blood atlas provides a resource for the AIRR community to interpret how peripheral
+B cell repertoires reflect underlying GCs and to categorize the interaction between cell states and clonal
+evolution.
+</div>
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Human Bone Marrow Plasma Cell Origin and Diversity as Determinants of Durability of Antibody Responses {#session4}
+
+<strong>Vishal N Rao<sup>1</sup></strong>, Gaspar Pacheco<sup>1</sup>, Shahab Saghaei<sup>1</sup>, Keerti
+Fnu<sup>1</sup>, Caihong Bi<sup>1</sup>, Duck-Kyun Yoo<sup>1</sup>, Halle Frey<sup>1</sup>, Duane R.
+Wesemann<sup>1,\*</sup>
+
+<sup>1</sup>Division of Allergy and Clinical Immunology, Brigham and Women’s Hospital, Boston, MA, USA
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+Antibody durability varies widely between individuals and is anchored by bone marrow plasma cells (BMPCs), but
+why durability differs remains unclear. BMPCs may derive from germinal center (GC) B cells, extrafollicular B
+cells, or peripheral memory B cells (MBCs), so we asked whether the MBC repertoire foreshadows durability. Among
+SARS-CoV-2 infection-naïve vaccinees, "rapid decayers," whose anti-spike titers plummeted from one month after
+dose one to 4-6 months after dose two, presented higher somatic hypermutation (SHM) among spike-specific B
+cells. Influenza hemagglutinin-specific B cells were also more mutated in rapid decayers, suggesting an
+antigen-agnostic MBC feature tied to durability. We then profiled BMPCs from healthy, food-allergic, and chronic
+spontaneous urticaria donors by CITE-seq, using surface CD19 as a longevity proxy, following previous studies
+showing that long-lived BMPCs are CD19low and recent arrivals are mostly CD19high. CD19high BMPCs showed higher
+SHM, more IgA1 cells, and upregulated proteostasis and antibody secretory markers. Clonotype analysis with
+dowser (Immcantation) revealed that IgA1 PCs were enriched among "heterogenic" clones that diversified via SHM,
+plausibly in GCs, while IgG1 PCs were enriched among singlet clones. These data support a model in which the
+bone marrow receives a constant influx of IgA1 CD19high PCs, plausibly from GCs sustained by chronic antigen
+exposure in gut Peyer's patches, that largely fail to become long-lived CD19low PCs, possibly because of high
+antibody secretory load. In contrast, IgG1 BMPCs arising from systemic exposures such as infection or
+vaccination convert efficiently to long-lived PCs and likely underpin durable protection against pathogens.
+</div>
+
+<strong>Associated publications:</strong>
+
+- https://doi.org/10.1101/2024.05.08.592267 (a part of the data presented in the abstract is covered in this preprint)
+
+<strong>Funding:</strong>
+
+- National Institutes of Health grant R01AI158811 (DRW)
+- National Institutes of Health grant R01AI170715 (DRW)
+- National Institutes of Health grant P01AI156072 (DRW)
+- Food Allergy Science Initiative (FASI)
+- Sanofi (DRW)
+- Anonymous donor (DRW)
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### How deeply do we need to sequence expanded B-cell clones to have confidence in their lineages? {#session5}
+
+<strong>Wenzhao Meng<sup>1</sup></strong>, Jing Sun<sup>1</sup>, Fang Liu<sup>1</sup>, 
+Aaron M. Rosenfeld<sup>1</sup>, Donna L. Farber<sup>2</sup>, Gisela Gabernet<sup>3</sup>, 
+Huimin Lyu<sup>3</sup>, Gur Yaari<sup>3</sup>, Steven H. Kleinstein<sup>3</sup> 
+and Eline T. Luning Prak<sup>1,\*</sup>
+
+<sup>1</sup>Department of Pathology and Laboratory Medicine, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104;
+<sup>2</sup>Division of Surgical Sciences and Department of Microbiology and Immunology, Columbia University, New York, NY 10032;
+<sup>3</sup>Departments of Pathology, Biomedical Informatics and Data Science and Immunobiology, Yale University School of Medicine, New Haven, CT 06520
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+Immune repertoires are diverse but their sampling is often limited. Sampling limitations are compounded in clonal 
+lineage analysis: a clone must be large and resampled many times to have confidence in its sequence variants, let 
+alone have confidence in the relative frequencies of those sequence variants. How do we know when we have sampled 
+enough?
+
+For the past several years, we have been using aliquots of pooled spleen DNA from a single human organ donor (D471) 
+as a batch control for IGH sequencing. Using the Immcantation framework, we applied different filtering and clonal 
+segregation parameters across 143 bulk gDNA IgH sequencing libraries (biological replicates). One version of this 
+analysis identified 444,430 unique sequences forming 196,185 clones, with 74 clones detected across ≥50 replicates. 
+Rarefaction modeling across different copy-number cutoffs revealed that stringently filtering low-frequency 
+duplicates mitigated sequencing errors, allowing some large clones to reach saturation plateaus in unique sequence 
+accumulation. In addition to comparing different data processing and filtering pipelines, we evaluated some of the 
+larger and moderate-sized clones to study lineage tree shapes at different levels of sampling by varying the number 
+of libraries that were used to create the lineages. We show how mitigating technical noise and running numerous 
+biological replicates are both essential for preventing misleading tree structures. Our results also highlight that 
+the Immcantation framework is useful for establishing optimal sequencing depth requirements and setting baseline 
+detection limits for robust lineage analysis.
+</div>
+
+<strong>Funding:</strong>
+
+P01 AI106697, P30 CA016520, U19 AI110483, U01 DK112217
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Single-Cell BCR Lineage Reconstruction Uncovers Divergent Evolution Between Anatomically Separate Follicular Lymphoma Lesions {#session6}
+
+<strong>Matthew K. Stern<sup>1,\*</sup></strong>, Fabian Sanchez<sup>1</sup>, Aravind Sivanesan<sup>1</sup>, 
+Sarah Haebe<sup>2</sup>, Ronald Levy<sup>3</sup>, Tanaya Shree<sup>1</sup>
+
+<sup>1</sup>Division of Hematology and Medical Oncology, Oregon Health and Science University, Portland OR, United States;
+<sup>2</sup>Medical Department III, Ludwig Maximilian University Hospital, Munich, Germany;
+<sup>3</sup>Division of Oncology, Department of Medicine, Stanford University School of Medicine, Stanford University, Stanford, CA, USA.
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+Many B cell lymphomas, and in particular Follicular lymphoma (FL), demonstrate ongoing somatic hypermutation at 
+immunoglobulin loci due to persistent activity of activation-induced cytidine deaminase (AICD), generating intrinsic 
+subclone-defining cell barcodes. Tracking these mutations, we previously showed that anatomically separate tumors 
+can exhibit clonal divergence in FL (Haebe, Shree et al., Blood, 2021). To define its basis, we performed 
+single-cell RNA sequencing with paired heavy- and light-chain BCR and TCR profiling on synchronously biopsied nodal 
+lesions from 16 FL patients, with serial tumor and blood samples. BCR repertoires were processed using Immcantation: 
+Change-O for V(D)J annotation, clonal grouping, and germline reconstruction; SHazaM for somatic hypermutation (SHM) 
+quantification; and Dowser for lineage tree building. Paired heavy/light-chain trees yielded higher-fidelity 
+phylogenies than heavy-chain-only trees and confirmed discordant evolution between sites in half of patients. SHM 
+analysis showed that discordant patients accumulated distinct mutation profiles at each site, consistent with 
+site-specific ongoing evolution. Concordant or discordant status remained stable over time despite marked shifts in 
+subclonal composition. Inferred copy number profiles tracked with BCR-defined subclones and differed between lesions 
+only in discordant patients; 2p gain was the only alteration recurrently associated with discordance. Gene 
+expression, transcription factor activity, and tumor-resident TCR repertoires diverged in parallel, and discordant 
+patients showed increased MIF signaling to tumor CD74/CXCR4, consistent with a retention signal favoring localized 
+evolution. Site-to-site FL divergence is thus rooted in genomic evolution that single-lesion biopsies miss in a 
+substantial fraction of patients, demonstrating the value of BCR phylogenetic tools in uncovering lymphoma biology.
+</div>
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Population-level diversity of human IGHC haplotypes and its impact on antibody isotype levels in the expressed repertoire {#session8}
+
+<strong>Uddalok Jana<sup>1</sup></strong>, Oscar L. Rodriguez<sup>2</sup>, Easton E Ford<sup>1</sup>, 
+Zach Vanwinkle<sup>1</sup>, Ayelet Peres<sup>4</sup>, Kaitlyn Shields<sup>1</sup>, 
+Steven Schultze<sup>1</sup>, David Smith<sup>1</sup>, Brandon Croslin<sup>1</sup>, 
+Eric Engelbrecht<sup>1</sup>, William Lees<sup>3</sup>, Gur Yaari<sup>4</sup>, 
+Melissa L. Smith<sup>1</sup>, Corey T. Watson<sup>1,\*</sup>
+
+<sup>1</sup>Department of Biochemistry and Molecular Genetics, University of Louisville School of Medicine, Louisville, KY, United States;
+<sup>2</sup>Department of Microbiology, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA;
+<sup>3</sup>Clareo Biosciences, Louisville, KY, USA;
+<sup>4</sup>Department of Pathology, Yale School of Medicine, New Haven, CT, USA
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+The Immunoglobulin heavy chain constant (IGHC) domain of antibodies (Abs) and B cell receptors (BCRs) plays a vital 
+role in immune function, aiding in antigen neutralization and elimination. Despite the known effects of IGHC genetic 
+variants on Abs/BCRs, population-level diversity at the IGHC locus, especially in underrepresented genetic 
+ancestries, remains poorly understood. To address this, we performed targeted long-read sequencing of the IGHC locus 
+in healthy donors from five diverse super-populations, generating a comprehensive catalog of IGHC single-nucleotide 
+variants (SNVs) and structural variants (SVs), yielding a high proportion of nonsynonymous variants linked to Ab 
+function. We observed differences in SV and allele frequencies between populations. Furthermore, we integrated 
+long-read genomic sequencing based personalized germline curation with full-length antibody repertoire sequencing 
+(FLAIRR-seq) of IgM, IgG, and IgA transcripts from healthy donors analyzed through Immcantation framework to 
+comprehensively profile IG-transcripts, including expressed IG variable (V), diversity (D), and joining (J) genes, 
+linked to nearly-full-length IGHC alleles of the same rearranged chromosome. This approach allowed us to 
+characterize Ab/BCR transcripts and their associated isotype, subisotype, and IGHC alleles, linking specific IGHC 
+variants to Ab diversity and lineage structure. Together, these establish a novel framework for studying IGHC 
+variation, offering insights into genotype-phenotype relationships and mechanisms of Ab-mediated diseases.
+</div>
+
+<strong>Associated publications:</strong>
+
+- https://doi.org/10.1016/j.xgen.2025.101058
+
+<strong>Funding:</strong>
+
+- NIAID R24 AI138963
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Integrated Bulk and Single-cell BCR Profiling Reveals Distinct Repertoire Features of Potent Influenza Vaccine Responses in Cancer {#session9}
+
+<strong>Carlotta Schieler<sup>1</sup></strong>, Burhan Sabuwala<sup>2</sup>, Sina Angenendt<sup>1</sup>, 
+Hans-Georg Kopp<sup>3</sup>, Martin Faehling<sup>4</sup>, Lars Zender<sup>5</sup>, 
+Claudia Lengerke<sup>6</sup>, Gur Yaari<sup>2</sup>, Steven Kleinstein<sup>2</sup>, 
+Florian Wimmers<sup>1,\*</sup>
+
+<sup>1</sup>Department of Molecular Medicine, University Hospital Tübingen, Germany;
+<sup>2</sup>Department of Pathology, Yale School of Medicine, USA;
+<sup>3</sup>Department of Hematology, Oncology and Palliative Medicine, Robert Bosch Krankenhaus Stuttgart, Germany;
+<sup>4</sup>Department of Pneumology, Klinikum Esslingen, Germany;
+<sup>5</sup>Department of Medical Oncology and Pneumology (Internal Medicine VIII), University Hospital Tübingen, Germany;
+<sup>6</sup>Department of Hematology, Oncology, Rheumatology and Clinical Immunology (Internal Medicine II), University Hospital Tübingen, Germany
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+<strong>Background</strong>
+
+Cancer patients respond poorly to influenza vaccination, yet the B-cell repertoire features underlying these 
+responses remain largely uncharacterized. We combined bulk and antigen-resolved single-cell profiling to relate 
+serology to repertoire structure and hypermutation.
+
+<strong>Methods</strong>
+
+We longitudinally studied healthy controls and patients with smoldering multiple myeloma (SMM), multiple myeloma 
+(MM) on post-transplant lenalidomide maintenance, and non-small-cell lung cancer (NSCLC) receiving PD-1 blockade. 
+Bulk BCR repertoires were reconstructed from RNA-seq (airrflow/TRUST4, \~130 participants). Single-cell profiling 
+(three donors each: control/MM/NSCLC) combined 10x 5′ sequencing with oligonucleotide-barcoded hemagglutinin (HA) 
+multimers from three influenza strains. Heavy chains were analyzed using nf-core/airrflow and Immcantation 
+(Change-O, SHazaM).
+
+<strong>Results</strong>
+
+SMM patients resembled controls in serological responses and bulk repertoire features, whereas MM and NSCLC patients 
+showed stronger binding and neutralizing antibody responses, with the greatest plasmablast expansion in NSCLC. MM 
+responses also extended to influenza strains absent from the vaccine. These responses coexisted with distinct 
+repertoire features: compared with controls, day-7 IgG1 repertoires were more polyclonal even after sequencing-depth 
+correction, while single-cell analysis revealed lower somatic hypermutation in plasmablasts, HA-binding memory B 
+cells, and the broader memory compartment. Probe-defined HA-binding clones from single-cell profiling were also 
+detectable in untargeted bulk RNA-seq without repertoire enrichment.
+
+<strong>Conclusion</strong>
+
+These findings suggest that MM and NSCLC patients mount effective vaccine responses through repertoire breadth and 
+clonal diversity rather than clonal focusing and affinity maturation, a pattern consistent with altered 
+germinal-center selection. Ongoing T follicular helper cell analyses will test this. Integrated Immcantation-based 
+analysis was central to revealing features not captured by serology.
+</div>
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Lower B cell repertoire diversity in PLWH limits the antigen-specific response {#session10}
+
+<strong>Emma Touizer<sup>1</sup></strong>, Peter Thomas<sup>1</sup>, Rosemarie Ford<sup>1</sup>, 
+Luke Muir<sup>1</sup>, Sarah Griffith<sup>1</sup>, Chloe Rees-Spear<sup>1</sup>, 
+Aljawharah Alrubayyi<sup>1,2</sup>, Noshin Hussain<sup>1</sup>, Ian Williams<sup>3</sup>, 
+Claire Mullender<sup>4</sup>, Irfaan Maan<sup>3,4</sup>, Laura Waters<sup>3</sup>, 
+Margaret Johnson<sup>1,5</sup>, Sara Madge<sup>5</sup>, Michael Youle<sup>1,5</sup>, 
+Tristan J. Barber<sup>4,5</sup>, Fiona Burns<sup>4,5</sup>, Sabine Kinloch<sup>1,5</sup>, 
+Sarah Rowland-Jones<sup>2</sup>, Richard Gilson<sup>3,4</sup>, Dimitra Peppa<sup>1,3,5</sup>, 
+Benny Chain<sup>1</sup>, Laura McCoy<sup>1</sup>
+
+<sup>1</sup>Institute of Immunity & Transplantation, Division of Infection & Immunity, University College London, UK;
+<sup>2</sup>Nuffield Department of Medicine, University of Oxford, Oxford, UK;
+<sup>3</sup>Mortimer Market Centre, Department of HIV, Central and North West London NHS Trust, UK;
+<sup>4</sup>Institute for Global Health, University College London, UK;
+<sup>5</sup>The Ian Charleson Day Centre, Royal Free Hospital NHS Foundation Trust, UK
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+We previously showed that people living with HIV (PLWH) have lower serological responses than HIV-negative controls 
+after SARS-CoV-2 vaccination. To better understand the mechanisms underlying this irregular vaccine response, we 
+characterised the antigen-specific and global BCR repertoire of PLWH.
+
+10 PLWH and 10 HIV-negative controls were selected after having received three doses of COVID-19 vaccination. Both 
+groups were further stratified by SARS-CoV-2 infection exposure. SARS-CoV-2 specific libraries were prepared post 
+antigen-specific sorting. Global BCR libraries were prepared from extracted total RNA. Libraries were run on an 
+Illumina MiSeq. VDJ reads were processed and analysed using the Immcantation framework to identify clonality, 
+characterise diversity and somatic hypermutation (SHM).
+
+We recovered 17,368 spike-specific and 9,222 global BCR sequences. PLWH’s global repertoire was found to be less 
+diverse at a clonal level than the HIV-negative controls’ repertoires. This was also true within the spike-specific 
+repertoire of SARS-CoV-2 naïve PLWH, however the added immune stimuli of a prior infection nullified that 
+difference. Additionally, we found that the IgG+ spike-specific repertoire was overtly mutated in PLWH alongside a 
+lower level of public clones than in HIV-negative counterparts.
+
+Here we show that the antigen-specific response from PLWH is restricted by its lack of BCR diversity and aberrant 
+SHM. This lack of diversity in PLWH was also observed within the global repertoire but could be overcome with 
+appropriate stimuli such as infection. This highlights that the serological defect seen in PLWH may be due to less 
+“successful” GC generation and inadequate affinity maturation.
+</div>
+
+<strong>Funding:</strong>
+
+This study was supported by UKRI MRC grant (MR/W020556/1) to LEM and DP. LEM receives funding from the ERC under the 
+European Union’s Horizon 2020 research and innovation program (Grant Agreement No. 757601) and is supported by an MRC 
+Career Development Award (MR/R008698/1). ET is supported by an MRC studentship (MR/N013867/1).
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
+
+### Integrating Single-Cell Transcriptomics with Immune Profiling to Study Tumour Evolution and Immune Dynamics in Follicular Lymphoma {#session11}
+
+<strong>Megan Perrett<sup>1,\*</sup></strong>, Lucy Pickard<sup>1</sup>, Findlay Bewicke-Copley<sup>1</sup>, 
+Carina Edmondson<sup>1</sup>, Giuseppe Palladino<sup>1</sup>, Faraz Khan<sup>2</sup>, 
+Connor Knight<sup>2</sup>, Emil Kumar<sup>2</sup>, Edward Poynton<sup>1</sup>, 
+Rajesh Detroja<sup>3</sup>, Verena Passerini<sup>4</sup>, Clementine Sarkozy<sup>5</sup>, 
+Ravi Jagatia<sup>1</sup>, Janet Matthews<sup>1</sup>, Ruth F Jarrett<sup>6</sup>, 
+Shamzah Araf<sup>7</sup>, John G Gribben<sup>1</sup>, Andrew Clear<sup>1</sup>, 
+Maria Calaminici<sup>1</sup>, Oliver Weigert<sup>4</sup>, Robert Kridel<sup>3</sup>, 
+Hamish W King<sup>8</sup>, Christian Steidl<sup>6</sup>, Mirjana Efremova<sup>2</sup>, 
+Jun Wang<sup>2</sup>, Jessica Okosun<sup>1,7</sup>
+
+<sup>1</sup>Centre for Haemato-Oncology, Barts Cancer Institute, Queen Mary University of London, London EC1M 6BQ, UK;
+<sup>2</sup>Centre for Cancer Genetics and Computational Biology, Barts Cancer Institute, Queen Mary University of London, London EC1M 6BQ, UK;
+<sup>3</sup>Princess Margaret Cancer Centre, University Health Network, Toronto, Ontario, Canada;
+<sup>4</sup>Department of Medicine III, Laboratory for Experimental Leukemia and Lymphoma Research (ELLF), Ludwig-Maximilians-University (LMU) Hospital, Munich, Germany;
+<sup>5</sup>Centre for Lymphoid Cancer, BC Cancer Research Institute, Vancouver, BC V5Z 1L3;
+<sup>6</sup>MRC-University of Glasgow Centre for Virus Research, Glasgow, UK;
+<sup>7</sup>Department of Haemato-Oncology, St Bartholomew’s Hospital, London EC1A 7BE, UK;
+<sup>8</sup>Epigenetics and Development Division, Walter and Eliza Hall Institute of Medical Research, Royal Parade, Parkville, VIC 3052, Australia
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+Follicular lymphoma (FL) is a mature B cell neoplasm with a heterogenous clinical course. Transformation to 
+high-grade lymphoma (tFL) is a leading cause of FL-related mortality. While bulk DNA-sequencing has characterised 
+genetic evolution of FL transformation, the biological determinants remain poorly understood. We performed 10X 5’ 
+single-cell RNA sequencing with matched B-cell and T-cell receptor (BCR/TCR) sequencing of non-transformed (ntFL) 
+and paired pre-transformed (pFL) and transformed (tFL) samples (n = 44 samples). We integrated outputs from the 
+nf-core/airrflow Nextflow pipeline with scVDJ-seq and scRNA-seq data (TRUST4), followed by the downstream 
+Immcantation single cell workflow for clonal analysis and lineage reconstruction of malignant B-cell clones (SCOPer, 
+IMGT, Dowser, IgPhyML). In parallel, TCR repertoires were analysed to characterise tumour-infiltrating T cell 
+clonality. Phylogenetic analysis of paired pFL-tFL samples identified both linear and divergent patterns of B-cell 
+evolution, with significant subclonal contraction at transformation. Mapping transcriptional states onto phylogenies 
+revealed that transcriptional states were not clonally fixed, suggesting that both evolutionary history and 
+phenotypic plasticity shape progression. TCR analysis identified long-term persisting clonotypes between pFL-tFL 
+(1-4% clonotypes, 7% T-cells), while novel clonotypes emerging at transformation frequently occupied CD8+ exhausted 
+states. Our findings demonstrate how Immcantation-based single-cell lineage reconstruction can resolve malignant 
+clonal evolution and its relationship with transcriptional plasticity. Together with transcriptional profiling, our 
+multi-omic analysis maps the co-evolution of FL B-cells and the TME through transformation, suggesting a dynamic 
+interplay between clonal evolution, phenotypic plasticity and immune remodelling rather than selection of a fixed 
+malignant phenotype.
+</div>
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
