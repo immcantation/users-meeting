@@ -60,3 +60,52 @@ cat(paste0('[<button type="button" class="btn btn-info btn-sm">Download iCalenda
 
 ## Abstracts
 
+### Integrating LIBRA-seq data with B-cell repertoire analysis {#session2}
+
+S. Marchand<sup>1,2,3</sup>, A. Trochel<sup>4</sup>, M. Loirat<sup>1</sup>, J. Mignon<sup>1</sup>, 
+T. Letellier<sup>5</sup>, M. Braud<sup>1</sup>, L. Delbos<sup>1</sup>, C. Fourgeux<sup>1</sup>, 
+S. Taouli<sup>1</sup>, C. Peltier<sup>1,6</sup>, L. Gautreau-Rolland<sup>4,7</sup>, 
+J. Poschmann<sup>1</sup>, G. Blancho<sup>1,3,5</sup>, X. Saulquin<sup>4,7</sup>, 
+C. Bressollette-Bodin<sup>1,2,3</sup>, <strong>D. McIlroy<sup>1,7,\*</sup></strong>
+
+<sup>1</sup>Nantes Université, CHU Nantes, INSERM, Center for Research in Transplantation and Translational Immunology, UMR 1064, ITUN2, F-44000, Nantes, France;
+<sup>2</sup>CHU Nantes, Nantes Université, Service de Virologie, Nantes, France;
+<sup>3</sup>Faculté de Médecine, Nantes Université, Nantes, France;
+<sup>4</sup>Nantes Université, Inserm UMR 1307, CNRS UMR 6075, CRCI2NA, Nantes, France;
+<sup>5</sup>Institut de Transplantation Urologie Néphrologie (ITUN), CHU Nantes, Nantes, France;
+<sup>6</sup>Faculté de Pharmacie, Nantes Université, Nantes, France;
+<sup>7</sup>Faculté des Sciences et des Techniques, Nantes Université, Nantes, France
+
+<sup>\*</sup>Corresponding author
+
+<div class="abstract-box">
+<strong>Abstract:</strong>
+
+BK polyomavirus (BKPyV) is a major complication in kidney transplant recipients (KTR), for which no specific 
+antiviral therapy is available. Modulation of immunosuppressive therapy results in virus clearance in most KTR 
+with BKPyV DNAemia (controllers), but a significant minority fail to clear the virus (non-controllers). Here, we 
+adapt LIBRA-seq, which links antibody sequence data to antigen specificity, to intact viral capsids of the four 
+BKPyV genotypes to study and compare BKPyV-specific B-cell repertoires in controllers (n=8) versus non-controllers 
+(n=3). Sequences were obtained for 5197 BKPyV-specific antibodies, and Immcantation was used to identify B-cell 
+clonotypes, quantify SHM, generate lineage trees and to identify selection in different BKPyV-specific B-cell sub 
+subsets. These parameters were combined with the predicted BKPyV genotype cross-reactivity of each B-cell, allowing 
+us to show that 1/ B-cells within a clonotype overwhelmingly shared the same cross-reactivity profile 2/ levels of 
+SHM were higher in cross-reactive compared to mono-specific B-cells, and 3/ the BKPyV-specific repertoire contained 
+a high proportion of IgM memory B-cells, including cross-reactive IgM lineages. Comparing selection pressure in IgM 
+and IgG memory lineages (>3 cells per clonotype, mean SHM > 2% or >4% within clonotype) using the BASELINe function 
+showed that positive selection had occurred within IgG, but not IgM lineages, consistent with an extrafollicular 
+origin of these IgM memory B-cells. 
+</div>
+
+<strong>Associated publications:</strong>
+
+- https://doi.org/10.64898/2026.02.03.26345220
+
+<strong>Funding:</strong>
+
+Agence Nationale de la Recherche (grant number ANR-22-CE15-0043) and by the Région Pays de la Loire 
+(Trajectoire Nationale 2023)
+
+<div class="back-to-program">
+[↑ Back to Program](#header)
+</div>
