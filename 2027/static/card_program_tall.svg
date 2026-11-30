@@ -29,7 +29,7 @@
   <text x="164" y="224.9" font-size="22" fill="#c9d6e2">Welcome</text>
   <line x1="36" y1="237.6" x2="1044" y2="237.6" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="270.1" font-size="22" fill="#66a2c9" font-weight="bold">10:10 am</text>
-  <text x="164" y="270.1" font-size="26" fill="#ffffff" font-weight="bold">Integrating LIBRA-seq data with B-cell repertoire analysis</text>
+  <text x="164" y="270.1" font-size="26" fill="#ffffff" font-weight="bold">Integrating LIBRA-seq Data with B-Cell Repertoire Analysis</text>
   <text x="164" y="298.8" font-size="20.8" fill="#c9d6e2">Prof. Dorian McIlroy · Nantes Université (FR)</text>
   <line x1="36" y1="314.1" x2="1044" y2="314.1" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="346.6" font-size="22" fill="#66a2c9" font-weight="bold">10:30 am</text>
@@ -42,8 +42,8 @@
   <text x="164" y="482.5" font-size="20.8" fill="#c9d6e2">Dr. Vishal Rao · Brigham and Women's Hospital (US)</text>
   <line x1="36" y1="497.9" x2="1044" y2="497.9" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="530.4" font-size="22" fill="#66a2c9" font-weight="bold">11:10 am</text>
-  <text x="164" y="530.4" font-size="26" fill="#ffffff" font-weight="bold">How deeply do we need to sequence expanded B-cell clones to have</text>
-  <text x="164" y="561.1" font-size="26" fill="#ffffff" font-weight="bold">confidence in their lineages?</text>
+  <text x="164" y="530.4" font-size="26" fill="#ffffff" font-weight="bold">How Deeply Do We Need to Sequence Expanded B-Cell Clones to Have</text>
+  <text x="164" y="561.1" font-size="26" fill="#ffffff" font-weight="bold">Confidence in Their Lineages?</text>
   <text x="164" y="589.7" font-size="20.8" fill="#c9d6e2">Dr. Wenzhao Meng · University of Pennsylvania (US)</text>
   <line x1="36" y1="605.1" x2="1044" y2="605.1" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="637.6" font-size="22" fill="#66a2c9" font-weight="bold">11:30 am</text>
@@ -55,18 +55,18 @@
   <text x="164" y="744.8" font-size="22" fill="#c9d6e2">Break</text>
   <line x1="36" y1="757.5" x2="1044" y2="757.5" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="790.0" font-size="22" fill="#66a2c9" font-weight="bold">12:10 pm</text>
-  <text x="164" y="790.0" font-size="26" fill="#ffffff" font-weight="bold">Population-level diversity of human IGHC haplotypes and its impact on</text>
-  <text x="164" y="820.7" font-size="26" fill="#ffffff" font-weight="bold">antibody isotype levels in the expressed repertoire</text>
+  <text x="164" y="790.0" font-size="26" fill="#ffffff" font-weight="bold">Population-Level Diversity of Human IGHC Haplotypes and Its Impact</text>
+  <text x="164" y="820.7" font-size="26" fill="#ffffff" font-weight="bold">on Antibody Isotype Levels in the Expressed Repertoire</text>
   <text x="164" y="849.4" font-size="20.8" fill="#c9d6e2">Mr. Uddalok Jana · University of Louisville (US)</text>
   <line x1="36" y1="864.8" x2="1044" y2="864.8" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="897.2" font-size="22" fill="#66a2c9" font-weight="bold">12:30 pm</text>
-  <text x="164" y="897.2" font-size="26" fill="#ffffff" font-weight="bold">Integrated Bulk and Single-cell BCR Profiling Reveals Distinct</text>
+  <text x="164" y="897.2" font-size="26" fill="#ffffff" font-weight="bold">Integrated Bulk and Single-Cell BCR Profiling Reveals Distinct</text>
   <text x="164" y="927.9" font-size="26" fill="#ffffff" font-weight="bold">Repertoire Features of Potent Influenza Vaccine Responses in Cancer</text>
   <text x="164" y="956.6" font-size="20.8" fill="#c9d6e2">Ms. Carlotta Schieler · University of Tuebingen (DE)</text>
   <line x1="36" y1="972.0" x2="1044" y2="972.0" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="1004.5" font-size="22" fill="#66a2c9" font-weight="bold">12:50 pm</text>
-  <text x="164" y="1004.5" font-size="26" fill="#ffffff" font-weight="bold">Lower B cell repertoire diversity in PLWH limits the antigen-specific</text>
-  <text x="164" y="1035.1" font-size="26" fill="#ffffff" font-weight="bold">response</text>
+  <text x="164" y="1004.5" font-size="26" fill="#ffffff" font-weight="bold">Lower B Cell Repertoire Diversity in PLWH Limits the Antigen-Specific</text>
+  <text x="164" y="1035.1" font-size="26" fill="#ffffff" font-weight="bold">Response</text>
   <text x="164" y="1063.8" font-size="20.8" fill="#c9d6e2">Dr. Emma Touizer · University College London (GB)</text>
   <line x1="36" y1="1079.2" x2="1044" y2="1079.2" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="36" y="1111.7" font-size="22" fill="#66a2c9" font-weight="bold">1:10 pm</text>

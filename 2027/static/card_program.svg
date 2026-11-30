@@ -29,8 +29,8 @@
   <text x="116" y="156" font-size="16" fill="#c9d6e2">Welcome</text>
   <line x1="28" y1="169.8" x2="576" y2="169.8" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="28" y="193.7" font-size="16" fill="#66a2c9" font-weight="bold">10:10 am</text>
-  <text x="116" y="193.7" font-size="18" fill="#ffffff" font-weight="bold">Integrating LIBRA-seq data with B-cell repertoire</text>
-  <text x="116" y="215.2" font-size="18" fill="#ffffff" font-weight="bold">analysis</text>
+  <text x="116" y="193.7" font-size="18" fill="#ffffff" font-weight="bold">Integrating LIBRA-seq Data with B-Cell Repertoire</text>
+  <text x="116" y="215.2" font-size="18" fill="#ffffff" font-weight="bold">Analysis</text>
   <text x="116" y="235.2" font-size="14.5" fill="#c9d6e2">Prof. Dorian McIlroy · Nantes Université (FR)</text>
   <line x1="28" y1="247.0" x2="576" y2="247.0" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="28" y="270.9" font-size="16" fill="#66a2c9" font-weight="bold">10:30 am</text>
@@ -45,8 +45,8 @@
   <text x="116" y="411.1" font-size="14.5" fill="#c9d6e2">Dr. Vishal Rao · Brigham and Women's Hospital (US)</text>
   <line x1="28" y1="422.9" x2="576" y2="422.9" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="28" y="446.8" font-size="16" fill="#66a2c9" font-weight="bold">11:10 am</text>
-  <text x="116" y="446.8" font-size="18" fill="#ffffff" font-weight="bold">How deeply do we need to sequence expanded B-cell</text>
-  <text x="116" y="468.3" font-size="18" fill="#ffffff" font-weight="bold">clones to have confidence in their lineages?</text>
+  <text x="116" y="446.8" font-size="18" fill="#ffffff" font-weight="bold">How Deeply Do We Need to Sequence Expanded</text>
+  <text x="116" y="468.3" font-size="18" fill="#ffffff" font-weight="bold">B-Cell Clones to Have Confidence in Their Lineages?</text>
   <text x="116" y="488.3" font-size="14.5" fill="#c9d6e2">Dr. Wenzhao Meng · University of Pennsylvania (US)</text>
   <line x1="28" y1="500.1" x2="576" y2="500.1" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="28" y="524" font-size="16" fill="#66a2c9" font-weight="bold">11:30 am</text>
@@ -58,20 +58,20 @@
   <text x="712" y="156" font-size="16" fill="#c9d6e2">Break</text>
   <line x1="624" y1="169.8" x2="1172" y2="169.8" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="624" y="193.6" font-size="16" fill="#66a2c9" font-weight="bold">12:10 pm</text>
-  <text x="712" y="193.6" font-size="18" fill="#ffffff" font-weight="bold">Population-level diversity of human IGHC haplotypes</text>
-  <text x="712" y="215.1" font-size="18" fill="#ffffff" font-weight="bold">and its impact on antibody isotype levels in the</text>
-  <text x="712" y="236.6" font-size="18" fill="#ffffff" font-weight="bold">expressed repertoire</text>
+  <text x="712" y="193.6" font-size="18" fill="#ffffff" font-weight="bold">Population-Level Diversity of Human IGHC</text>
+  <text x="712" y="215.1" font-size="18" fill="#ffffff" font-weight="bold">Haplotypes and Its Impact on Antibody Isotype</text>
+  <text x="712" y="236.6" font-size="18" fill="#ffffff" font-weight="bold">Levels in the Expressed Repertoire</text>
   <text x="712" y="256.6" font-size="14.5" fill="#c9d6e2">Mr. Uddalok Jana · University of Louisville (US)</text>
   <line x1="624" y1="268.4" x2="1172" y2="268.4" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="624" y="292.2" font-size="16" fill="#66a2c9" font-weight="bold">12:30 pm</text>
-  <text x="712" y="292.2" font-size="18" fill="#ffffff" font-weight="bold">Integrated Bulk and Single-cell BCR Profiling Reveals</text>
-  <text x="712" y="313.7" font-size="18" fill="#ffffff" font-weight="bold">Distinct Repertoire Features of Potent Influenza</text>
-  <text x="712" y="335.2" font-size="18" fill="#ffffff" font-weight="bold">Vaccine Responses in Cancer</text>
+  <text x="712" y="292.2" font-size="18" fill="#ffffff" font-weight="bold">Integrated Bulk and Single-Cell BCR Profiling</text>
+  <text x="712" y="313.7" font-size="18" fill="#ffffff" font-weight="bold">Reveals Distinct Repertoire Features of Potent</text>
+  <text x="712" y="335.2" font-size="18" fill="#ffffff" font-weight="bold">Influenza Vaccine Responses in Cancer</text>
   <text x="712" y="355.2" font-size="14.5" fill="#c9d6e2">Ms. Carlotta Schieler · University of Tuebingen (DE)</text>
   <line x1="624" y1="367.0" x2="1172" y2="367.0" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="624" y="390.8" font-size="16" fill="#66a2c9" font-weight="bold">12:50 pm</text>
-  <text x="712" y="390.8" font-size="18" fill="#ffffff" font-weight="bold">Lower B cell repertoire diversity in PLWH limits the</text>
-  <text x="712" y="412.3" font-size="18" fill="#ffffff" font-weight="bold">antigen-specific response</text>
+  <text x="712" y="390.8" font-size="18" fill="#ffffff" font-weight="bold">Lower B Cell Repertoire Diversity in PLWH Limits the</text>
+  <text x="712" y="412.3" font-size="18" fill="#ffffff" font-weight="bold">Antigen-Specific Response</text>
   <text x="712" y="432.3" font-size="14.5" fill="#c9d6e2">Dr. Emma Touizer · University College London (GB)</text>
   <line x1="624" y1="444.1" x2="1172" y2="444.1" stroke="#ffffff" stroke-opacity="0.13"/>
   <text x="624" y="467.9" font-size="16" fill="#66a2c9" font-weight="bold">1:10 pm</text>
