@@ -41,13 +41,21 @@ An abstract template is available for download <a href="static/AbstractTemplate.
 </div>
 
 <!-- side box -->
+```{r, echo=FALSE}
+# Small registration button shown at the bottom of the card
+card_button <- ""
+if (!is.null(REGISTRATION_FORM) && REGISTRATION_FORM != "") {
+    form_name <- if (SUBMISSION_IS_OPEN) "registration and abstract submission form" else "registration form"
+    card_button <- paste0('<a class="btn btn-success btn-sm" href="',
+                          REGISTRATION_FORM, '" target="_blank" rel="noopener">Go to the ', form_name, '</a>')
+}
+```
+
 <div class="card text-white bg-primary mb-3" style="max-width: 35rem; float:right;">
 <div class="card-header"><img src='static/immcantation-circle.png' style="max-width: 10rem; float:right;"></div>
 <div class="card-body">
 <div class="card-title"></div>
 <div class="card-text">
-
-<!-- <button type="button" class="btn btn-outline-primary">[Go to the <br> registration form](`r REGISTRATION_FORM`)</button> -->
 
 ```{r, eval=!SUBMISSION_IS_OPEN & !is.null(SUBMISSION_OPENS), echo=FALSE, results='asis'}
 cat(paste0("**Abstract submission opens**: ", SUBMISSION_OPENS))
@@ -66,6 +74,8 @@ if (!EARLY_PROGRAM_RELEASE) {
 ```
 
 <!--**Registration ends**: `r REGISTRATION_ENDS`-->
+
+`r card_button`
 
 </div></div>
  </div>
